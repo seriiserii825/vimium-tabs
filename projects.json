@@ -609,7 +609,7 @@
       }
     ],
     "title": "f-case-in-sicilia",
-    "updated_at": 1708004874544
+    "updated_at": 1796028143074
   },
   {
     "id": 1707839959760,
@@ -626,7 +626,7 @@
       }
     ],
     "title": "b-case-in-sicilia",
-    "updated_at": 1707839959760
+    "updated_at": 1796034771968
   },
   {
     "id": 1708014611301,
@@ -879,7 +879,7 @@
       }
     ],
     "title": "f-bmp-modena",
-    "updated_at": 1791368726938
+    "updated_at": 1795788425311
   },
   {
     "id": 1712827393232,
@@ -1880,7 +1880,7 @@
       }
     ],
     "title": "f-eccomachine",
-    "updated_at": 1791443995962
+    "updated_at": 1795598501816
   },
   {
     "id": 1729665297787,
@@ -2118,7 +2118,7 @@
       }
     ],
     "title": "f-scuola-sci-sestriere",
-    "updated_at": 1765296102024
+    "updated_at": 1795612185288
   },
   {
     "id": 1732541233936,
@@ -2826,7 +2826,7 @@
       }
     ],
     "title": "f-area-51",
-    "updated_at": 1784038967310
+    "updated_at": 1795783848172
   },
   {
     "id": 1745933508934,
@@ -3261,7 +3261,7 @@
       }
     ],
     "title": "f-detove",
-    "updated_at": 1793269738844
+    "updated_at": 1795784753791
   },
   {
     "id": 1752063282850,
@@ -3641,18 +3641,19 @@
     "id": 1759826633350,
     "items": [
       {
-        "id": 1759826633533,
-        "title": "Dashboard ‹ bs-csm-servizi — WordPress",
-        "url": "http://bs-csm-servizi.local/wp-admin/"
+        "id": 1796046022866,
+        "title": "Bacheca ‹ Csm servizi — WordPress",
+        "url": "http://lc-csm-servizi.local/wp-admin/#"
       },
       {
-        "id": 1759826633945,
-        "title": "bs-csm-servizi",
-        "url": "http://bs-csm-servizi.local/"
+        "active": true,
+        "id": 1796046022867,
+        "title": "CSM Ambiente Lavoro Soc. Cooperativa | Servizi per le imprese a Modena",
+        "url": "http://lc-csm-servizi.local/"
       }
     ],
     "title": "f-csm-servizi",
-    "updated_at": 1769528526824
+    "updated_at": 1796046023979
   },
   {
     "id": 1759826686236,
@@ -3845,7 +3846,7 @@
       }
     ],
     "title": "f-borgoluceit",
-    "updated_at": 1795593656376
+    "updated_at": 1795766927583
   },
   {
     "id": 1761642195688,
@@ -4059,7 +4060,7 @@
       }
     ],
     "title": "f-albergo-roma",
-    "updated_at": 1764776724296
+    "updated_at": 1795776182240
   },
   {
     "id": 1763999086572,
@@ -4302,7 +4303,7 @@
       }
     ],
     "title": "f-cear",
-    "updated_at": 1768320446962
+    "updated_at": 1795789616182
   },
   {
     "id": 1768377075123,
@@ -5714,7 +5715,7 @@
       }
     ],
     "title": "f-storm",
-    "updated_at": 1791892856118
+    "updated_at": 1795793407578
   },
   {
     "id": 1788949043760,
@@ -6240,7 +6241,7 @@
       }
     ],
     "title": "f-tesi-engineering",
-    "updated_at": 1795594486316
+    "updated_at": 1795612609340
   },
   {
     "id": 1795435129173,
@@ -6263,6 +6264,6 @@
       }
     ],
     "title": "b-tesi-engineering",
-    "updated_at": 1795594588326
+    "updated_at": 1795594618727
   }
 ]
