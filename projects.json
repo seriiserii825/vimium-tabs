@@ -6229,24 +6229,19 @@
     "id": 1795435082658,
     "items": [
       {
-        "id": 1796305380887,
-        "title": "Board | Te.si Engineering - ProTask",
-        "url": "https://worktask.bludelego.it/p/board/te.si-engineering"
-      },
-      {
-        "id": 1796305380888,
-        "title": "TE.S.I. S.r.l. – Figma",
-        "url": "https://www.figma.com/design/Hq79LhUwESJHsUUrsNwsOo/TE.S.I.-S.r.l.?node-id=488-29&t=0gZ2JqhDrzZ75qGO-0"
+        "id": 1796312519866,
+        "title": "Bacheca ‹ Tesi Engineering — WordPress",
+        "url": "http://lc-tesi-engineering.local/wp-admin/"
       },
       {
         "active": true,
-        "id": 1796305380889,
-        "title": "TE.S.I. S.r.l. (Copy) – Figma",
-        "url": "https://www.figma.com/design/xzacE5RS5xOmbcLD8zxFn9/TE.S.I.-S.r.l.--Copy-?node-id=22-141&p=f&m=dev"
+        "id": 1796312519867,
+        "title": "TE.S.I. | Consulenza tecnica e realizzazione di macchine speciali",
+        "url": "http://lc-tesi-engineering.local/"
       }
     ],
     "title": "f-tesi-engineering",
-    "updated_at": 1796312457817
+    "updated_at": 1796312523801
   },
   {
     "id": 1795435129173,
