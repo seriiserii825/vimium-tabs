@@ -346,7 +346,7 @@
       }
     ],
     "title": "f-casa-helen",
-    "updated_at": 1766056317245
+    "updated_at": 1796217429453
   },
   {
     "id": 1703684242266,
@@ -609,7 +609,7 @@
       }
     ],
     "title": "f-case-in-sicilia",
-    "updated_at": 1796051997980
+    "updated_at": 1796284361197
   },
   {
     "id": 1707839959760,
@@ -4094,7 +4094,7 @@
       }
     ],
     "title": "f-max-kebab",
-    "updated_at": 1796052793583
+    "updated_at": 1796220152678
   },
   {
     "id": 1764665961694,
@@ -6229,19 +6229,24 @@
     "id": 1795435082658,
     "items": [
       {
-        "id": 1795538334462,
-        "title": "Modifica pagina “Home” ‹ Tesi Engineering — WordPress",
-        "url": "http://lc-tesi-engineering.local/wp-admin/post.php?post=48&action=edit"
+        "id": 1796305380887,
+        "title": "Board | Te.si Engineering - ProTask",
+        "url": "https://worktask.bludelego.it/p/board/te.si-engineering"
+      },
+      {
+        "id": 1796305380888,
+        "title": "TE.S.I. S.r.l. – Figma",
+        "url": "https://www.figma.com/design/Hq79LhUwESJHsUUrsNwsOo/TE.S.I.-S.r.l.?node-id=488-29&t=0gZ2JqhDrzZ75qGO-0"
       },
       {
         "active": true,
-        "id": 1795538334463,
-        "title": "TE.S.I. | Consulenza tecnica e realizzazione di macchine speciali",
-        "url": "http://lc-tesi-engineering.local/"
+        "id": 1796305380889,
+        "title": "TE.S.I. S.r.l. (Copy) – Figma",
+        "url": "https://www.figma.com/design/xzacE5RS5xOmbcLD8zxFn9/TE.S.I.-S.r.l.--Copy-?node-id=22-141&p=f&m=dev"
       }
     ],
     "title": "f-tesi-engineering",
-    "updated_at": 1795612609340
+    "updated_at": 1796305381998
   },
   {
     "id": 1795435129173,
@@ -6264,7 +6269,7 @@
       }
     ],
     "title": "b-tesi-engineering",
-    "updated_at": 1795594618727
+    "updated_at": 1796304037755
   },
   {
     "id": 1796125840227,
