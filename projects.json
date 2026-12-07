@@ -6283,5 +6283,23 @@
     ],
     "title": "f-newenergymoda",
     "updated_at": 1796125840227
+  },
+  {
+    "id": 1796630316186,
+    "items": [
+      {
+        "id": 1796630316186,
+        "title": "Panou control ‹ Max Kebab — WordPress",
+        "url": "http://lc-backend-maxkebab.local/wp-admin/"
+      },
+      {
+        "active": true,
+        "id": 1796630316187,
+        "title": "Max Kebab Chișinău & Ialoveni | Kebab proaspăt, rapid și gustos",
+        "url": "http://localhost:3000/"
+      }
+    ],
+    "title": "f-new-maxkebab",
+    "updated_at": 1796630316186
   }
 ]
