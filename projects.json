@@ -6462,5 +6462,23 @@
     ],
     "title": "f-semplicemente",
     "updated_at": 1797930751732
+  },
+  {
+    "id": 1798016822949,
+    "items": [
+      {
+        "id": 1798016822949,
+        "title": "Impostazioni generali ‹ Semplicemente — WordPress",
+        "url": "https://wp-semplicemente.seriiburduja.org/wp-admin/options-general.php"
+      },
+      {
+        "active": true,
+        "id": 1798016822950,
+        "title": "Semplicemente - Alleniamo le relazioni per aiutare le aziende a crescere",
+        "url": "https://wp-semplicemente.seriiburduja.org/"
+      }
+    ],
+    "title": "f-wp-semplicemente",
+    "updated_at": 1798016822949
   }
 ]
